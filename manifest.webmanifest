@@ -1,2 +1,18 @@
-{"name":"تقييمي","short_name":"تقييمي","description":"المنصة الإلكترونية للتقييمات والأداءات","lang":"ar","dir":"rtl","start_url":"./","scope":"./","display":"standalone","orientation":"any","background_color":"#0E7C73","theme_color":"#0E7C73",
-"icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any"},{"src":"icon-m-192.png","sizes":"192x192","type":"image/png","purpose":"maskable"},{"src":"icon-m-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
+{
+  "name": "تقييمي",
+  "short_name": "تقييمي",
+  "description": "التقييمات والأداءات الصفية والمنزلية لطلاب الثانوي",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F5F6FC",
+  "theme_color": "#3446A8",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
